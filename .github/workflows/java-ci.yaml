@@ -16,6 +16,6 @@ permissions:
 
 jobs:
   ci:
-    uses: nyg/workflows/.github/workflows/maven-ci.yml@0ae4a517b672b1fe5255664ffdf8f16bb5019621 # v1.4.0
+    uses: nyg/workflows/.github/workflows/maven-ci.yml@2f1f82c3a21ce6c6afd63121b1cc44ddde7cb12c # v1.7.0
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
